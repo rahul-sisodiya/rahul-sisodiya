@@ -14,7 +14,7 @@ Patients can book appointments and follow their position in a live queue. Doctor
 
 **Built with** React, Tailwind CSS, Node.js, Express, MongoDB, and Socket.IO.
 
-[Explore QTrack →](https://github.com/rahul-sisodiya/QTrack-Final)
+[Open live demo →](https://q-track-jade.vercel.app/landingpage) · [View source →](https://github.com/rahul-sisodiya/QTrack-Final)
 
 ### EasyRead · PDF reader and library
 
