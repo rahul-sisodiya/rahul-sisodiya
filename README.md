@@ -8,13 +8,13 @@
 
 ### QTrack · Clinic queues and appointments
 
+[Open QTrack live demo →](https://q-track-jade.vercel.app/landingpage)
+
 Patients can book appointments and follow their position in a live queue. Doctors and administrators can update the queue, manage patient records, and review activity in a dashboard.
 
 ![Illustrated QTrack workflow: book a visit, track the live queue, and see when it’s your turn.](assets/qtrack-flow.gif)
 
 **Built with** React, Tailwind CSS, Node.js, Express, MongoDB, and Socket.IO.
-
-[Open live demo →](https://q-track-jade.vercel.app/landingpage) · [View source →](https://github.com/rahul-sisodiya/QTrack-Final)
 
 ### EasyRead · PDF reader and library
 
