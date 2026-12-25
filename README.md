@@ -20,6 +20,8 @@ Patients can book appointments and follow their position in a live queue. Doctor
 
 Upload PDFs, switch between page and scroll modes, and pick up where you left off. EasyRead saves highlights and has built-in dictionary, translation, and vocabulary tools for reading unfamiliar material.
 
+![Illustrated EasyRead workflow: open a PDF, highlight a passage, and resume reading.](assets/easyread-preview.gif)
+
 **Built with** React, Tailwind CSS, Node.js, Express, and MongoDB.
 
 [View source →](https://github.com/rahul-sisodiya/EasyRead) · [Open demo →](https://easyread-1.onrender.com/)
