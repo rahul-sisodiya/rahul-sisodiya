@@ -1,0 +1,47 @@
+name: Refresh GitHub bonsai
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-github-bonsai
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the profile
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+
+      - name: Render the bonsai
+        uses: egorthinks/git-bonsai@d968719b0071aba5aeec8373019ddf70214af706
+        with:
+          user: rahul-sisodiya
+          season: spring
+          commit: 'false'
+          output-dir: ${{ runner.temp }}/git-bonsai
+
+      - name: Publish the GIF if it changed
+        env:
+          RENDER_DIRECTORY: ${{ runner.temp }}/git-bonsai
+        run: |
+          cp "$RENDER_DIRECTORY/bonsai.gif" assets/github-bonsai.gif
+          if git diff --quiet -- assets/github-bonsai.gif; then
+            echo "The bonsai GIF is unchanged."
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/github-bonsai.gif
+          git commit -m 'Refresh bonsai from GitHub activity'
+          git push origin HEAD:main
