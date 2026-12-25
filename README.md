@@ -1,4 +1,4 @@
-# Rahul Singh
+# ![Rahul Singh](assets/profile-banner.gif)
 
 **Computer Science Engineering student at GLA University, Mathura.** I build full-stack web apps with React and Node.js, and practice algorithms in Java.
 
@@ -38,3 +38,11 @@ Upload PDFs, switch between page and scroll modes, and pick up where you left of
 ## Coding practice
 
 [DSA practice repository](https://github.com/rahul-sisodiya/DSA-Practice) · [LeetCode](https://leetcode.com/u/rahul_sisodiya/) · [Codeforces](https://codeforces.com/profile/rahul_sisodiya) · [HackerRank](https://www.hackerrank.com/profile/rahulsingh936805)
+
+## Bonsai
+
+<p align="center">
+  <img src="assets/bonsai-synth-spring.gif" width="175" height="162" alt="Animated pixel-art bonsai with teal and gold spring foliage" />
+  <br />
+  <sub>Decorative bonsai rendered with <a href="https://github.com/egorthinks/git-bonsai">Git Bonsai</a> using synthetic data.</sub>
+</p>
