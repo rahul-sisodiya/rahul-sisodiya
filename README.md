@@ -42,7 +42,7 @@ Upload PDFs, switch between page and scroll modes, and pick up where you left of
 ## Bonsai
 
 <p align="center">
-  <img src="assets/bonsai-synth-spring.gif" width="175" height="162" alt="Animated pixel-art bonsai with teal and gold spring foliage" />
+  <img src="assets/github-bonsai.gif" width="210" alt="Animated windswept bonsai based on my public GitHub activity" />
   <br />
-  <sub>Decorative bonsai rendered with <a href="https://github.com/egorthinks/git-bonsai">Git Bonsai</a> using synthetic data.</sub>
+  <sub>Grown from my public GitHub activity with <a href="https://github.com/egorthinks/git-bonsai">Git Bonsai</a>.</sub>
 </p>
